@@ -1,0 +1,126 @@
+.input-box-container {
+  padding: 12px;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+}
+
+.input-box-wrapper {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.input-box-wrapper:focus-within {
+  border-color: #075e54;
+  box-shadow: 0 0 0 2px rgba(7, 94, 84, 0.1), 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.input-textarea {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  resize: none;
+  font-size: 16px;
+  line-height: 1.4;
+  min-height: 24px;
+  max-height: 120px;
+  padding: 8px 0;
+  color: #111111;
+}
+
+.input-textarea::placeholder {
+  color: #8696a0;
+  font-style: normal;
+}
+
+.input-textarea:disabled {
+  color: #8696a0;
+  background-color: transparent;
+}
+
+.send-button {
+  background-color: var(--wa-green);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.send-button:hover:not(:disabled) {
+  background-color: #075e54;
+  transform: scale(1.05);
+}
+
+.send-button:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.send-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  background-color: #ccc;
+}
+
+.send-button.active {
+  background-color: #25d366;
+}
+
+.send-button.active:hover {
+  background-color: var(--wa-green);
+}
+
+.input-hint {
+  text-align: right;
+  font-size: 11px;
+  color: #8696a0;
+  margin-top: 4px;
+  padding-right: 12px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .input-box-container {
+    padding: 12px;
+  }
+
+  .input-box-wrapper {
+    padding: 6px 10px;
+  }
+
+  .input-textarea {
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+
+  .send-button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .input-box-container {
+    padding: 10px;
+  }
+
+  .input-box-wrapper {
+    padding: 4px 8px;
+  }
+
+  .send-button {
+    width: 32px;
+    height: 32px;
+  }
+}

@@ -1,0 +1,63 @@
+:root {
+  --wa-green: #075e54;
+  --wa-light-green: #dcf8c6;
+  --wa-blue: #0b93f6;
+  --wa-bg: #efeae2;
+  --wa-gray: #f0f0f0;
+}
+
+.App {
+  text-align: center;
+  background-color: var(--wa-bg);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+.App-header {
+  background: var(--wa-green);
+  color: white;
+  padding: 16px 20px;
+  border-bottom: 2px solid #075e54;
+  display: none; /* Hidden for WhatsApp-like UI */
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.App-header p {
+  margin: 4px 0 0 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.App-main {
+  flex: 1;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  background-color: var(--wa-bg);
+}
+
+.App-footer {
+  background-color: var(--wa-bg);
+  color: #667785;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  border-top: 1px solid #ddd;
+  display: none; /* Hidden for WhatsApp-like UI */
+}
+
+/* WhatsApp-style overall styling */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--wa-bg);
+}

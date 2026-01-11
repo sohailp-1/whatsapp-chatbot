@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -X POST https://openrouter.ai/api/v1/chat/completions -H \"Authorization: Bearer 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\" -H \"Content-Type: application/json\" -d '{\"\"model\"\": \"\"xiaomi/mimo-v2-flash:free\"\", \"\"messages\"\": [{\"\"role\"\": \"\"user\"\", \"\"content\"\": \"\"Hello\"\"}]}')",
+      "Bash(curl:*)",
+      "Bash(npm run dev)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(powershell -Command \"Stop-Process -Id 19104 -Force -ErrorAction SilentlyContinue; echo ''Process killed''\")"
+    ]
+  }
+}
